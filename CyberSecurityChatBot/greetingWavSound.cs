@@ -15,11 +15,6 @@ namespace CyberSecurityChatBot
         public greetingWavSound()
         {
 
-            Console.WriteLine("=== Sound Player App ===");
-
-
-
-            Console.WriteLine("\nSound is playing...");
 
 
 
