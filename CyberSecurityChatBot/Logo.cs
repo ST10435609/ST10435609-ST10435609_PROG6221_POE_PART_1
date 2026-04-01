@@ -51,8 +51,8 @@ namespace CyberSecurityChatBot
 
             }//end of the outer for loop
 
-            Console.WriteLine("\nWelcome to the Cybersecurity Awareness Bot!\n");
-            Console.WriteLine("How can I assist you today?");
+            Console.WriteLine("\n\n");
+
         }
 
 

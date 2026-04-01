@@ -44,6 +44,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ChatBot.cs" />
     <Compile Include="greetingWavSound.cs" />
     <Compile Include="Logo.cs" />
     <Compile Include="Program.cs" />

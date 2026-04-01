@@ -18,8 +18,10 @@ namespace CyberSecurityChatBot
             new greetingWavSound();
 
             // 3. Welcome Message
-            Console.WriteLine("\nWelcome to the Cybersecurity Awareness Bot!\n");
-            Console.WriteLine("How can I assist you today?\n");
+            // Start chatbot logic
+            ChatBot bot = new ChatBot();
+            bot.Start();
+
 
         }
     }
