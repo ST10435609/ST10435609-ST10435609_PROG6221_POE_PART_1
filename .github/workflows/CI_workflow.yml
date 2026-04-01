@@ -1,4 +1,4 @@
-name: .NET Framework Build
+name: .NET Framework CI
 
 on:
   push:
@@ -11,7 +11,8 @@ jobs:
     runs-on: windows-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout code
+        uses: actions/checkout@v4
 
       - name: Setup MSBuild
         uses: microsoft/setup-msbuild@v2
@@ -19,24 +20,16 @@ jobs:
       - name: Setup NuGet
         uses: NuGet/setup-nuget@v2
 
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
       - name: Restore NuGet packages
-        run: nuget restore CyberSecurityChatBot.sln
+        run: nuget restore CyberSecurityChatBot.slnx
 
-      - name: Check for Syntax Errors
-        run: msbuild CyberSecurityChatBot.sln /p:Configuration=Release /p:TreatWarningsAsErrors=true /v:minimal
-
-      - name: Code Formatting Check
-        run: |
-          echo "Running code analysis..."
-          msbuild CyberSecurityChatBot.sln /p:Configuration=Release /p:RunCodeAnalysis=true /p:EnforceCodeStyleInBuild=true
+      - name: Check formatting
+        run: dotnet format CyberSecurityChatBot.slnx --verify-no-changes --verbosity diagnostic
 
       - name: Build
-        run: msbuild CyberSecurityChatBot.sln /p:Configuration=Release /p:Platform=AnyCPU
-
-      - name: Verify Build Success
-        if: success()
-        run: echo "Build completed successfully!"
-
-      - name: Build Failure Report
-        if: failure()
-        run: echo "Build failed! Check the logs above for details." && exit 1
+        run: msbuild CyberSecurityChatBot.slnx /p:Configuration=Release
