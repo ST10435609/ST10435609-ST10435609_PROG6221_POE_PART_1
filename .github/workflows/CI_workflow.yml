@@ -11,16 +11,16 @@ jobs:
     runs-on: windows-latest
 
     steps:
-    - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-    - name: Setup MSBuild
-      uses: microsoft/setup-msbuild@v2
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
 
-    - name: Setup NuGet
-      uses: NuGet/setup-nuget@v2
+      - name: Setup NuGet
+        uses: NuGet/setup-nuget@v2
 
-    - name: Restore NuGet packages
-      run: nuget restore CyberSecurityChatBot.sln
+      - name: Restore NuGet packages
+        run: nuget restore CyberSecurityChatBot/CyberSecurityChatBot.csproj
 
-    - name: Build
-      run: msbuild CyberSecurityChatBot.sln /p:Configuration=Release /p:Platform="Any CPU"
+      - name: Build
+        run: msbuild CyberSecurityChatBot/CyberSecurityChatBot.csproj /p:Configuration=Release /p:Platform="Any CPU"
