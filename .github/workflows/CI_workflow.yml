@@ -20,7 +20,7 @@ jobs:
         uses: NuGet/setup-nuget@v2
 
       - name: Restore NuGet packages
-        run: nuget restore CyberSecurityChatBot/CyberSecurityChatBot.csproj
+        run: nuget restore CyberSecurityChatBot.slnx
 
       - name: Build
-        run: msbuild CyberSecurityChatBot/CyberSecurityChatBot.csproj /p:Configuration=Release /p:Platform="Any CPU"
+        run: msbuild CyberSecurityChatBot.slnx /p:Configuration=Release
