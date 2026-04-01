@@ -163,7 +163,7 @@ namespace CyberSecurityChatBot
             else
             {
                 Console.ForegroundColor = ConsoleColor.Red;
-                TypeText("I didn't quite understand that. Could you rephrase");
+                TypeText("I didn't quite understand that. Could you rephrase?");
             }
 
             Console.ResetColor();
