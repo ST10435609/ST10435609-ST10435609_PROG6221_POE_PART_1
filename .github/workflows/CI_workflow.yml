@@ -1,0 +1,35 @@
+name: .NET Framework CI
+
+on:
+  push:
+    branches: [ "master" ]
+  pull_request:
+    branches: [ "master" ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Setup NuGet
+        uses: NuGet/setup-nuget@v2
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore NuGet packages
+        run: nuget restore CyberSecurityChatBot.slnx
+
+      - name: Check formatting
+        run: dotnet format CyberSecurityChatBot.slnx --verify-no-changes --verbosity diagnostic
+
+      - name: Build
+        run: msbuild CyberSecurityChatBot.slnx /p:Configuration=Release
