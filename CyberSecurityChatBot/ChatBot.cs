@@ -30,6 +30,8 @@ namespace CyberSecurityChatBot
             Console.WriteLine("============================================================");
             Console.ResetColor();
 
+            Console.WriteLine();
+
             Console.ForegroundColor = ConsoleColor.Blue;
             Console.Write("ChatBot: ");
             Console.ResetColor();
@@ -50,17 +52,24 @@ namespace CyberSecurityChatBot
                 Console.Write("ChatBot: ");
                 Console.ResetColor();
 
+
                 Console.ForegroundColor = ConsoleColor.Cyan;
                 TypeText("Please enter your name.");
                 Console.ResetColor();
+
+                Console.WriteLine();
 
                 Console.ForegroundColor = ConsoleColor.DarkMagenta;
                 Console.Write("You: ");
                 Console.ResetColor();
 
+
+
                 // Read the user's name from the console.
                 // value is provided.
                 userName = Console.ReadLine();
+
+                Console.WriteLine();
 
                 if (string.IsNullOrWhiteSpace(userName))
                 {
@@ -82,7 +91,7 @@ namespace CyberSecurityChatBot
 
             Console.ForegroundColor = ConsoleColor.Cyan;
             // Greet the user and prompt for their question topic.
-            TypeText("Hi " + userName + ". How can I help you today?");
+            TypeText("Hi " + userName + ". How can I help you today?\n ***e.g (password safety,Phishing,Safe browsing)***");
             Console.ResetColor();
 
             Console.WriteLine();
@@ -98,6 +107,8 @@ namespace CyberSecurityChatBot
 
                 // Read the user's question/input. 
                 userQuestion = Console.ReadLine();
+
+                Console.WriteLine();
 
                 if (string.IsNullOrWhiteSpace(userQuestion))
                 {
