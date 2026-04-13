@@ -6,24 +6,24 @@ The chatbot engages with users, responds to basic questions, and offers recommen
 
 
 
-Features
-- Displays an ASCII logo at startup
-- Plays a greeting sound using SoundPlayer
-- Asks for the user's name and personalizes responses
-- Responds to basic cybersecurity questions:
+-Features
+ Displays an ASCII logo at startup
+ Plays a greeting sound using SoundPlayer
+ Asks for the user's name and personalizes responses
+ Responds to basic cybersecurity questions:
 1 Password safety
 2 Phishing
 3 Safe browsing
-- Handles invalid or empty input
-- Uses colored text and structured formatting for better UI
-- Includes a typing effect for a more natural conversation
+ Handles invalid or empty input
+ Uses colored text and structured formatting for better UI
+ Includes a typing effect for a more natural conversation
 
-Technologies Used
-- C# (.NET)
-- Console Application
-- GitHub Actions (CI)
+-Technologies Used
+ C# (.NET)
+ Console Application
+ GitHub Actions (CI)
 
-How to Run the Application
+-How to Run the Application
 1. Open the project in Visual Studio
 2. Ensure the following files are included:
   - `logo.jpg`
@@ -33,7 +33,7 @@ How to Run the Application
 4. Run the program
 
 
-How to Use the Chatbot
+-How to Use the Chatbot
 1. Enter your name when prompted
 2. Ask questions such as:
   - "How are you?"
@@ -51,23 +51,25 @@ Program Flow
 
 
 
-Input Validation
-- The chatbot checks for empty input
-- Prompts the user to try again if input is invalid
-- Provides a default response if the question is not understood
+-Input Validation
+ The chatbot checks for empty input
+ Prompts the user to try again if input is invalid
+ Provides a default response if the question is not understood
 
-GitHub & CI Setup
+-GitHub & CI Setup
 This project uses **GitHub Actions** for Continuous Integration.
 
-The CI workflow:
+-The CI workflow:
 
-- Dependency restoration
+ Dependency restoration
+ Project building
 
-- Project building
+Formatting checks
 
-- Formatting checks
-- 
-YouTube video link: https://youtu.be/CcmNFci4VQw
+-YouTube video link:
+https://youtu.be/CcmNFci4VQw
+<img width="1352" height="643" alt="yt" src="https://github.com/user-attachments/assets/5fa63b06-fddd-4174-b3e6-c64ad8aeaad0" />
+
 
 workflow file:
 
