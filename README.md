@@ -49,7 +49,7 @@ Program Flow
 4. Starts chatbot logic
 5. User interacts with chatbot until typing `exit`
 
----
+
 
 Input Validation
 - The chatbot checks for empty input
@@ -66,6 +66,8 @@ The CI workflow:
 - Project building
 
 - Formatting checks
+- 
+YouTube video link: https://youtu.be/CcmNFci4VQw
 
 workflow file:
 
